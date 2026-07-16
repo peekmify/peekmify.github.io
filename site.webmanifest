@@ -1,0 +1,12 @@
+{
+  "name": "PeekMify",
+  "short_name": "PeekMify",
+  "description": "Measurable and reversible Windows optimization for stable CS2 sessions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    { "src": "assets/peekmify-icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

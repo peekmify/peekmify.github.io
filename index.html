@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="PeekMify — локальный и обратимый оптимизатор Windows для стабильной игры в CS2.">
+  <meta name="keywords" content="PeekMify, CS2 optimizer, оптимизатор CS2, Windows gaming optimizer, Match Lock, jitter, ping, frame pacing">
+  <meta name="author" content="PeekMify">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://peekmify.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://peekmify.github.io/?lang=ru">
+  <link rel="alternate" hreflang="en" href="https://peekmify.github.io/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://peekmify.github.io/">
+  <meta property="og:title" content="PeekMify — CS2 Performance Optimizer">
+  <meta property="og:description" content="Измеримая оптимизация, Match Lock и полный откат — без драйвера, инъекций и доступа к памяти CS2.">
+  <meta property="og:image" content="https://peekmify.github.io/assets/app-ru.jpg">
+  <meta property="og:image:alt" content="PeekMify Windows application interface">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://peekmify.github.io/">
+  <meta property="og:site_name" content="PeekMify">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PeekMify — CS2 Performance Optimizer">
+  <meta name="twitter:description" content="Measurable Windows optimization, Match Lock, and full restore for CS2.">
+  <meta name="twitter:image" content="https://peekmify.github.io/assets/app-ru.jpg">
+  <title>PeekMify — CS2 Performance Optimizer</title>
+  <link rel="icon" href="assets/peekmify-icon.png">
+  <link rel="apple-touch-icon" href="assets/peekmify-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="donation.css">
+  <link rel="stylesheet" href="security.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PeekMify",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "description": "A local, measurable and reversible Windows optimizer for stable Counter-Strike 2 sessions.",
+    "url": "https://peekmify.github.io/",
+    "downloadUrl": "https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe",
+    "softwareVersion": "1.1.0",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "image": "https://peekmify.github.io/assets/app-ru.jpg",
+    "publisher": { "@type": "Organization", "name": "PeekMify", "url": "https://peekmify.github.io/" }
+  }
+  </script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <canvas id="ambient" aria-hidden="true"></canvas>
+  <div class="top-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="PeekMify">
+      <img src="assets/peekmify-icon.png" alt="" width="46" height="46">
+      <span>Peek<span>Mify</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#features" data-ru="Возможности" data-en="Features">Возможности</a>
+      <a href="#how" data-ru="Как работает" data-en="How it works">Как работает</a>
+      <a href="#safety" data-ru="Безопасность" data-en="Safety">Безопасность</a>
+      <a href="#requirements" data-ru="Требования" data-en="Requirements">Требования</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ru" class="active">RU</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+      <a class="donate-link header-donate" href="#support"><span class="heart">♥</span><span data-ru="Поддержать" data-en="Support">Поддержать</span></a>
+      <a class="download small magnetic" href="https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+        <span data-ru="Скачать" data-en="Download">Скачать</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><i></i><span data-ru="ИЗМЕРИМАЯ ОПТИМИЗАЦИЯ ДЛЯ CS2" data-en="MEASURABLE CS2 OPTIMIZATION">ИЗМЕРИМАЯ ОПТИМИЗАЦИЯ ДЛЯ CS2</span></div>
+        <h1>Peak performance.<br><span>Full control.</span></h1>
+        <p class="lead" data-ru="PeekMify освобождает локальные ресурсы для игры, проверяет результат и возвращает каждую изменённую настройку после матча." data-en="PeekMify frees local resources for the game, measures the result, and restores every changed setting after the match.">PeekMify освобождает локальные ресурсы для игры, проверяет результат и возвращает каждую изменённую настройку после матча.</p>
+        <div class="hero-actions">
+          <a class="download primary magnetic" href="https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe">
+            <span class="bolt">ϟ</span>
+            <span data-ru="СКАЧАТЬ ДЛЯ WINDOWS" data-en="DOWNLOAD FOR WINDOWS">СКАЧАТЬ ДЛЯ WINDOWS</span>
+            <span class="shine"></span>
+          </a>
+          <a class="ghost" href="#how"><span data-ru="Как это работает" data-en="How it works">Как это работает</span><span>→</span></a>
+        </div>
+        <div class="release-line">
+          <span><i class="status-dot"></i><span id="release-version">v1.1.0</span></span>
+          <span>Windows 10 / 11 x64</span>
+          <span data-ru="Автономная сборка" data-en="Self-contained build">Автономная сборка</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="orbit one"></div><div class="orbit two"></div>
+        <div class="app-window">
+          <div class="window-glow"></div>
+          <img id="app-shot" src="assets/app-ru.jpg" alt="PeekMify application home screen" width="445" height="518">
+          <div class="scanline"></div>
+        </div>
+        <div class="floating-card latency"><span>P95</span><strong>REAL DATA</strong><small data-ru="без подмены метрик" data-en="no fake metrics">без подмены метрик</small></div>
+        <div class="floating-card restore"><span>↺</span><strong>ROLLBACK</strong><small data-ru="точный возврат" data-en="exact restore">точный возврат</small></div>
+      </div>
+    </section>
+
+    <section class="proof-strip reveal" aria-label="Product principles">
+      <article><strong>1</strong><span data-ru="кнопка для Match Lock" data-en="button for Match Lock">кнопка для Match Lock</span></article>
+      <article><strong>0</strong><span data-ru="драйверов и инъекций" data-en="drivers and injections">драйверов и инъекций</span></article>
+      <article><strong>100%</strong><span data-ru="локальная обработка" data-en="local processing">локальная обработка</span></article>
+      <article><strong>FULL</strong><span data-ru="автоматический откат" data-en="automatic rollback">автоматический откат</span></article>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading reveal">
+        <div class="kicker" data-ru="ВОЗМОЖНОСТИ" data-en="FEATURES">ВОЗМОЖНОСТИ</div>
+        <h2 data-ru="Стабильность вместо магических твиков" data-en="Stability instead of magic tweaks">Стабильность вместо магических твиков</h2>
+        <p data-ru="PeekMify меняет только то, что может измерить и безопасно восстановить." data-en="PeekMify changes only what it can measure and safely restore.">PeekMify меняет только то, что может измерить и безопасно восстановить.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="icon">ϟ</div><h3>Match Lock</h3><p data-ru="Автоматически обнаруживает CS2, повышает безопасный приоритет игры и снижает конкуренцию разрешённых фоновых приложений." data-en="Detects CS2, safely prioritizes the game, and reduces competition from approved background apps.">Автоматически обнаруживает CS2, повышает безопасный приоритет игры и снижает конкуренцию разрешённых фоновых приложений.</p><span data-ru="Один клик · полный возврат" data-en="One click · full restore">Один клик · полный возврат</span></article>
+        <article class="feature-card reveal delay-1"><div class="icon">⌁</div><h3 data-ru="Сетевая диагностика" data-en="Network diagnostics">Сетевая диагностика</h3><p data-ru="Реальные median, P95, jitter, packet loss, локальный шлюз и состояние активного адаптера." data-en="Real median, P95, jitter, packet loss, local gateway, and active adapter status.">Реальные median, P95, jitter, packet loss, локальный шлюз и состояние активного адаптера.</p><span data-ru="Никакого перехвата пакетов" data-en="No packet interception">Никакого перехвата пакетов</span></article>
+        <article class="feature-card reveal delay-2"><div class="icon">◎</div><h3 data-ru="Советник по серверам" data-en="Server advisor">Советник по серверам</h3><p data-ru="Сравнивает маршруты до 19 регионов по ping, P95, jitter и потерям, предлагает основной и запасной вариант." data-en="Compares routes to 19 regions by ping, P95, jitter, and loss, then suggests a primary and backup.">Сравнивает маршруты до 19 регионов по ping, P95, jitter и потерям, предлагает основной и запасной вариант.</p><span data-ru="Честная оценка маршрута" data-en="Honest route estimate">Честная оценка маршрута</span></article>
+        <article class="feature-card reveal"><div class="icon">⌁</div><h3>Input Pipeline Lab</h3><p data-ru="Измеряет Raw Input, polling stability, click-to-frame, USB/HID-путь и frame pacing в отдельной сцене PeekMify." data-en="Measures Raw Input, polling stability, click-to-frame, USB/HID path, and frame pacing in a PeekMify-only scene.">Измеряет Raw Input, polling stability, click-to-frame, USB/HID-путь и frame pacing в отдельной сцене PeekMify.</p><span data-ru="Без доступа к CS2" data-en="No CS2 access">Без доступа к CS2</span></article>
+        <article class="feature-card reveal delay-1"><div class="icon">◈</div><h3 data-ru="Профиль процессора" data-en="CPU profile">Профиль процессора</h3><p data-ru="Определяет класс ПК, контролирует загрузку и применяет документированные настройки питания через отдельный процесс с повышением прав." data-en="Classifies the PC, monitors load, and applies documented power settings through a separately elevated broker.">Определяет класс ПК, контролирует загрузку и применяет документированные настройки питания через отдельный процесс с повышением прав.</p><span data-ru="Без Realtime и BIOS-твиков" data-en="No Realtime or BIOS tweaks">Без Realtime и BIOS-твиков</span></article>
+        <article class="feature-card reveal delay-2"><div class="icon">↺</div><h3 data-ru="Транзакционный откат" data-en="Transactional rollback">Транзакционный откат</h3><p data-ru="Исходное состояние сохраняется до изменений. После выхода из CS2 или при ошибке настройки возвращаются автоматически." data-en="Original state is saved before changes. Settings are restored automatically after CS2 exits or if an error occurs.">Исходное состояние сохраняется до изменений. После выхода из CS2 или при ошибке настройки возвращаются автоматически.</p><span data-ru="Аварийное восстановление" data-en="Emergency restore">Аварийное восстановление</span></article>
+      </div>
+    </section>
+
+    <section class="section split" id="how">
+      <div class="section-heading sticky reveal">
+        <div class="kicker" data-ru="КАК ЭТО РАБОТАЕТ" data-en="HOW IT WORKS">КАК ЭТО РАБОТАЕТ</div>
+        <h2 data-ru="От измерения до полного возврата" data-en="From measurement to full restore">От измерения до полного возврата</h2>
+        <p data-ru="Агрессивность никогда не важнее стабильности и обратимости." data-en="Aggressiveness never outranks stability and reversibility.">Агрессивность никогда не важнее стабильности и обратимости.</p>
+      </div>
+      <div class="timeline">
+        <article class="step reveal"><b>01</b><div><h3 data-ru="Диагностика" data-en="Diagnostics">Диагностика</h3><p data-ru="Считываются CPU, RAM, диск, сеть, безопасность Windows и состояние CS2." data-en="CPU, RAM, disk, network, Windows security, and CS2 state are measured.">Считываются CPU, RAM, диск, сеть, безопасность Windows и состояние CS2.</p></div></article>
+        <article class="step reveal"><b>02</b><div><h3 data-ru="Снимок состояния" data-en="State snapshot">Снимок состояния</h3><p data-ru="PeekMify сохраняет приоритеты процессов и активный план питания до первого изменения." data-en="PeekMify saves process priorities and the active power plan before the first change.">PeekMify сохраняет приоритеты процессов и активный план питания до первого изменения.</p></div></article>
+        <article class="step reveal"><b>03</b><div><h3 data-ru="Match Lock" data-en="Match Lock">Match Lock</h3><p data-ru="Разрешённый фон ограничивается, CS2 получает безопасный приоритет, включается лёгкий мониторинг." data-en="Approved background work is limited, CS2 gets a safe priority, and lightweight monitoring starts.">Разрешённый фон ограничивается, CS2 получает безопасный приоритет, включается лёгкий мониторинг.</p></div></article>
+        <article class="step reveal"><b>04</b><div><h3 data-ru="Проверка результата" data-en="Result verification">Проверка результата</h3><p data-ru="Показатели до/после сохраняются локально. Если измеримого улучшения нет, PeekMify так и сообщает." data-en="Before/after metrics are stored locally. If there is no measurable improvement, PeekMify says so.">Показатели до/после сохраняются локально. Если измеримого улучшения нет, PeekMify так и сообщает.</p></div></article>
+        <article class="step reveal"><b>05</b><div><h3 data-ru="Автовосстановление" data-en="Automatic restore">Автовосстановление</h3><p data-ru="После закрытия CS2 все применённые изменения возвращаются к исходным значениям." data-en="After CS2 closes, every applied change returns to its original value.">После закрытия CS2 все применённые изменения возвращаются к исходным значениям.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section safety" id="safety">
+      <div class="safety-panel reveal">
+        <div>
+          <div class="kicker green" data-ru="FACEIT-СОВМЕСТИМЫЙ ПОДХОД" data-en="FACEIT-COMPATIBLE APPROACH">FACEIT-СОВМЕСТИМЫЙ ПОДХОД</div>
+          <h2 data-ru="Работа с Windows, а не с игрой" data-en="Works with Windows, not the game">Работа с Windows, а не с игрой</h2>
+          <p data-ru="PeekMify создан для безопасной совместимости: он не внедряется в CS2 и не взаимодействует с FACEIT Anti-Cheat. PeekMify — независимый продукт, не связанный с FACEIT или Valve." data-en="PeekMify is designed for safe compatibility: it does not inject into CS2 or interact with FACEIT Anti-Cheat. PeekMify is independent and is not affiliated with FACEIT or Valve.">PeekMify создан для безопасной совместимости: он не внедряется в CS2 и не взаимодействует с FACEIT Anti-Cheat. PeekMify — независимый продукт, не связанный с FACEIT или Valve.</p>
+          <a href="privacy.html" data-ru="Политика приватности →" data-en="Privacy policy →">Политика приватности →</a>
+        </div>
+        <ul>
+          <li><i>✓</i><span data-ru="Нет собственного драйвера" data-en="No custom driver">Нет собственного драйвера</span></li>
+          <li><i>✓</i><span data-ru="Нет DLL injection и hooks" data-en="No DLL injection or hooks">Нет DLL injection и hooks</span></li>
+          <li><i>✓</i><span data-ru="Нет чтения памяти CS2" data-en="No CS2 memory access">Нет чтения памяти CS2</span></li>
+          <li><i>✓</i><span data-ru="Нет игрового overlay" data-en="No in-game overlay">Нет игрового overlay</span></li>
+          <li><i>✓</i><span data-ru="Нет перехвата игровых пакетов" data-en="No game-packet interception">Нет перехвата игровых пакетов</span></li>
+          <li><i>✓</i><span data-ru="Нет отключения Defender и Firewall" data-en="Does not disable Defender or Firewall">Нет отключения Defender и Firewall</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section security-proof" id="security-check">
+      <div class="section-heading reveal">
+        <div class="kicker green" data-ru="ПРОВЕРЯЕМАЯ БЕЗОПАСНОСТЬ" data-en="VERIFIABLE SECURITY">ПРОВЕРЯЕМАЯ БЕЗОПАСНОСТЬ</div>
+        <h2 data-ru="Не обещание — проверяемые данные релиза" data-en="Not a promise — verifiable release data">Не обещание — проверяемые данные релиза</h2>
+        <p data-ru="Ни один сканер не даёт абсолютной гарантии. Поэтому мы публикуем дату проверки, результат Microsoft Defender, SHA-256 установщика и прямую страницу анализа VirusTotal." data-en="No scanner provides an absolute guarantee. We publish the scan date, Microsoft Defender result, installer SHA-256, and the direct VirusTotal analysis page instead.">Ни один сканер не даёт абсолютной гарантии. Поэтому мы публикуем дату проверки, результат Microsoft Defender, SHA-256 установщика и прямую страницу анализа VirusTotal.</p>
+      </div>
+      <div class="security-grid reveal">
+        <article><span>MICROSOFT DEFENDER</span><strong id="defender-status" data-ru="Ожидает финальной проверки" data-en="Pending final scan">Ожидает финальной проверки</strong><small id="scan-date" data-ru="Дата появится после публикации" data-en="Date appears after release">Дата появится после публикации</small></article>
+        <article><span>VIRUSTOTAL</span><strong id="virustotal-status" data-ru="Ожидает загрузки" data-en="Pending upload">Ожидает загрузки</strong><a id="virustotal-link" class="security-link disabled" href="#security-check" aria-disabled="true" data-ru="Открыть отчёт →" data-en="Open report →">Открыть отчёт →</a></article>
+        <article class="hash-card"><span>SHA-256 · PeekMify-Setup-x64.exe</span><code id="installer-sha">Будет опубликован после финальной сборки</code><button id="copy-hash" type="button" data-ru="Копировать хэш" data-en="Copy hash">Копировать хэш</button></article>
+      </div>
+    </section>
+
+    <section class="section" id="comparison">
+      <div class="section-heading reveal"><div class="kicker" data-ru="ПОЧЕМУ PEEKMIFY" data-en="WHY PEEKMIFY">ПОЧЕМУ PEEKMIFY</div><h2 data-ru="Не очередной набор твиков" data-en="Not another tweak pack">Не очередной набор твиков</h2></div>
+      <div class="comparison reveal">
+        <div class="compare-row head"><span></span><strong>PeekMify</strong><span data-ru="Обычный tweak pack" data-en="Typical tweak pack">Обычный tweak pack</span></div>
+        <div class="compare-row"><span data-ru="Показатели до/после" data-en="Before/after metrics">Показатели до/после</span><strong>✓</strong><em>—</em></div>
+        <div class="compare-row"><span data-ru="Точный автоматический откат" data-en="Exact automatic restore">Точный автоматический откат</span><strong>✓</strong><em data-ru="редко" data-en="rare">редко</em></div>
+        <div class="compare-row"><span data-ru="Защищённые системные процессы" data-en="Protected system processes">Защищённые системные процессы</span><strong>✓</strong><em>?</em></div>
+        <div class="compare-row"><span data-ru="Без опасных таймерных/BIOS-хаков" data-en="No unsafe timer/BIOS hacks">Без опасных таймерных/BIOS-хаков</span><strong>✓</strong><em>—</em></div>
+        <div class="compare-row"><span data-ru="Автообновление с SHA-256" data-en="SHA-256 verified updates">Автообновление с SHA-256</span><strong>✓</strong><em>—</em></div>
+      </div>
+    </section>
+
+    <section class="section requirements" id="requirements">
+      <div class="section-heading reveal"><div class="kicker" data-ru="СИСТЕМНЫЕ ТРЕБОВАНИЯ" data-en="SYSTEM REQUIREMENTS">СИСТЕМНЫЕ ТРЕБОВАНИЯ</div><h2 data-ru="Маленькое приложение. Никаких лишних зависимостей." data-en="Small app. No extra runtime required.">Маленькое приложение. Никаких лишних зависимостей.</h2></div>
+      <div class="requirement-grid">
+        <article class="reveal"><span>OS</span><strong>Windows 10 22H2 / 11</strong><small>64-bit</small></article>
+        <article class="reveal delay-1"><span>CPU</span><strong data-ru="x64 · 2 ядра" data-en="x64 · 2 cores">x64 · 2 ядра</strong><small data-ru="рекомендуется 4+" data-en="4+ recommended">рекомендуется 4+</small></article>
+        <article class="reveal delay-2"><span>RAM</span><strong data-ru="2 ГБ свободно" data-en="2 GB available">2 ГБ свободно</strong><small data-ru="для самого PeekMify" data-en="for PeekMify itself">для самого PeekMify</small></article>
+        <article class="reveal"><span>DISK</span><strong data-ru="300 МБ" data-en="300 MB">300 МБ</strong><small data-ru="установщик и данные" data-en="installer and data">установщик и данные</small></article>
+        <article class="reveal delay-1"><span>NETWORK</span><strong data-ru="Необязательно" data-en="Optional">Необязательно</strong><small data-ru="нужно для обновлений и теста серверов" data-en="needed for updates and server tests">нужно для обновлений и теста серверов</small></article>
+        <article class="reveal delay-2"><span>RUNTIME</span><strong data-ru="Встроен" data-en="Included">Встроен</strong><small>.NET 8 self-contained</small></article>
+      </div>
+      <p class="requirement-note reveal" data-ru="Это требования PeekMify. Для запуска Counter-Strike 2 применяются отдельные системные требования Steam/Valve. Права администратора запрашиваются только для действий, меняющих системный план питания или установки обновления." data-en="These are PeekMify requirements. Counter-Strike 2 has separate Steam/Valve requirements. Administrator approval is requested only for system power-plan actions or installing an update.">Это требования PeekMify. Для запуска Counter-Strike 2 применяются отдельные системные требования Steam/Valve. Права администратора запрашиваются только для действий, меняющих системный план питания или установки обновления.</p>
+    </section>
+
+    <section class="section screenshots" id="screenshots">
+      <div class="section-heading reveal"><div class="kicker" data-ru="ИНТЕРФЕЙС" data-en="INTERFACE">ИНТЕРФЕЙС</div><h2 data-ru="Один экран. Только важное." data-en="One screen. Only what matters.">Один экран. Только важное.</h2></div>
+      <div class="shot-stage reveal"><div class="shot-aura"></div><img id="gallery-shot" src="assets/app-ru.jpg" alt="PeekMify user interface" width="445" height="518"></div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="section-heading reveal"><div class="kicker">FAQ</div><h2 data-ru="Частые вопросы" data-en="Frequently asked questions">Частые вопросы</h2></div>
+      <div class="faq-list">
+        <details class="reveal"><summary data-ru="PeekMify уменьшит мой физический пинг?" data-en="Will PeekMify lower my physical ping?">PeekMify уменьшит мой физический пинг?</summary><p data-ru="Приложение не может изменить расстояние до сервера или маршрут провайдера. Оно помогает обнаружить локальный jitter, потери и перегрузку, а также советует более стабильный регион по реальным измерениям." data-en="The app cannot change distance to the server or your ISP route. It helps detect local jitter, loss, and contention, and recommends a more stable region from real measurements.">Приложение не может изменить расстояние до сервера или маршрут провайдера. Оно помогает обнаружить локальный jitter, потери и перегрузку, а также советует более стабильный регион по реальным измерениям.</p></details>
+        <details class="reveal"><summary data-ru="Улучшает ли программа регистрацию урона?" data-en="Does it improve hit registration?">Улучшает ли программа регистрацию урона?</summary><p data-ru="Серверную регистрацию изменить нельзя. PeekMify улучшает только локальные условия: стабильность frametime, отправки ввода и сети. Это может сделать игровой процесс ровнее, но не меняет логику сервера." data-en="Server-side hit registration cannot be changed. PeekMify improves only local conditions: frametime, input delivery, and network stability. That can make play feel smoother but never changes server logic.">Серверную регистрацию изменить нельзя. PeekMify улучшает только локальные условия: стабильность frametime, отправки ввода и сети. Это может сделать игровой процесс ровнее, но не меняет логику сервера.</p></details>
+        <details class="reveal"><summary data-ru="Безопасно ли использовать с FACEIT?" data-en="Is it safe to use with FACEIT?">Безопасно ли использовать с FACEIT?</summary><p data-ru="PeekMify не внедряется в игру, не читает её память, не ставит драйвер, не создаёт overlay и не взаимодействует с Anti-Cheat. Это независимый продукт; официального одобрения FACEIT мы не заявляем." data-en="PeekMify does not inject into the game, read its memory, install a driver, create an overlay, or interact with Anti-Cheat. It is independent; we do not claim official FACEIT endorsement.">PeekMify не внедряется в игру, не читает её память, не ставит драйвер, не создаёт overlay и не взаимодействует с Anti-Cheat. Это независимый продукт; официального одобрения FACEIT мы не заявляем.</p></details>
+        <details class="reveal"><summary data-ru="Можно ли вернуть все настройки?" data-en="Can every setting be restored?">Можно ли вернуть все настройки?</summary><p data-ru="Да. Состояние сохраняется до изменения. Возврат выполняется повторным нажатием, после закрытия CS2, при следующем запуске после сбоя или кнопкой аварийного восстановления." data-en="Yes. State is saved before changes. Restore runs on a second click, after CS2 exits, on the next start after a crash, or through Emergency Restore.">Да. Состояние сохраняется до изменения. Возврат выполняется повторным нажатием, после закрытия CS2, при следующем запуске после сбоя или кнопкой аварийного восстановления.</p></details>
+        <details class="reveal"><summary data-ru="Как работают обновления?" data-en="How do updates work?">Как работают обновления?</summary><p data-ru="PeekMify проверяет официальный файл версии на этом сайте. При наличии новой версии появляется кнопка. После нажатия установщик скачивается с GitHub Releases, проверяется по SHA-256 и запускается с подтверждением Windows." data-en="PeekMify checks the official version manifest on this site. A button appears when a new version exists. After you click, the installer is downloaded from GitHub Releases, SHA-256 verified, and launched with Windows approval.">PeekMify проверяет официальный файл версии на этом сайте. При наличии новой версии появляется кнопка. После нажатия установщик скачивается с GitHub Releases, проверяется по SHA-256 и запускается с подтверждением Windows.</p></details>
+        <details class="reveal"><summary data-ru="Почему Windows может показать предупреждение?" data-en="Why can Windows show a warning?">Почему Windows может показать предупреждение?</summary><p data-ru="Первая публичная версия пока не подписана коммерческим сертификатом Authenticode. Всегда скачивайте её только с peekmify.github.io и сверяйте SHA-256 в релизе." data-en="The first public build is not yet signed with a commercial Authenticode certificate. Download only from peekmify.github.io and verify the SHA-256 shown in the release.">Первая публичная версия пока не подписана коммерческим сертификатом Authenticode. Всегда скачивайте её только с peekmify.github.io и сверяйте SHA-256 в релизе.</p></details>
+      </div>
+    </section>
+
+    <section class="support-section section reveal" id="support">
+      <div class="support-orb" aria-hidden="true"><span>♥</span></div>
+      <div class="support-copy">
+        <div class="kicker" data-ru="ДОБРОВОЛЬНАЯ ПОДДЕРЖКА" data-en="VOLUNTARY SUPPORT">ДОБРОВОЛЬНАЯ ПОДДЕРЖКА</div>
+        <h2 data-ru="Помогите PeekMify развиваться" data-en="Help PeekMify grow">Помогите PeekMify развиваться</h2>
+        <p data-ru="PeekMify остаётся бесплатным. Если приложение оказалось полезным, вы можете добровольно поддержать разработку, тестирование и будущую цифровую подпись релизов." data-en="PeekMify remains free. If it helps you, you can voluntarily support development, testing, and future code signing for releases.">PeekMify остаётся бесплатным. Если приложение оказалось полезным, вы можете добровольно поддержать разработку, тестирование и будущую цифровую подпись релизов.</p>
+      </div>
+      <div class="donate-actions">
+        <a class="donate-link donate-large magnetic" href="https://www.donationalerts.com/r/v4rkyn" target="_blank" rel="noopener noreferrer"><span class="heart">♥</span><span data-ru="DONATIONALERTS" data-en="DONATIONALERTS">DONATIONALERTS</span><i></i></a>
+        <a class="donate-link donate-large kofi magnetic" href="https://ko-fi.com/v4rkyn" target="_blank" rel="noopener noreferrer"><span class="cup" aria-hidden="true">☕</span><span data-ru="ПОДДЕРЖАТЬ НА KO-FI" data-en="SUPPORT ON KO-FI">ПОДДЕРЖАТЬ НА KO-FI</span><i></i></a>
+      </div>
+    </section>
+
+    <section class="final-cta section reveal">
+      <div class="cta-rings" aria-hidden="true"></div>
+      <img src="assets/peekmify-icon.png" alt="" width="82" height="82">
+      <h2 data-ru="Готов к стабильному матчу?" data-en="Ready for a stable match?">Готов к стабильному матчу?</h2>
+      <p data-ru="Сначала измерение. Затем безопасная оптимизация. После игры — полный возврат." data-en="Measure first. Optimize safely. Restore completely after the game.">Сначала измерение. Затем безопасная оптимизация. После игры — полный возврат.</p>
+      <a class="download primary magnetic" href="https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe"><span class="bolt">ϟ</span><span data-ru="СКАЧАТЬ PEEKMIFY" data-en="DOWNLOAD PEEKMIFY">СКАЧАТЬ PEEKMIFY</span><span class="shine"></span></a>
+      <small>Windows 10/11 · x64 · <span data-ru="бесплатно" data-en="free">бесплатно</span></small>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><img src="assets/peekmify-icon.png" alt="" width="38" height="38"><span>Peek<span>Mify</span></span></div>
+    <p>© <span id="year"></span> PeekMify. <span data-ru="Независимый проект." data-en="Independent project.">Независимый проект.</span></p>
+    <div><a href="privacy.html" data-ru="Приватность" data-en="Privacy">Приватность</a><a href="changelog.html" data-ru="Изменения" data-en="Changelog">Изменения</a><a href="https://github.com/peekmify/peekmify.github.io">GitHub</a></div>
+  </footer>
+</body>
+</html>
