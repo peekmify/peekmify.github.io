@@ -1,0 +1,11 @@
+# PeekMify
+
+> PeekMify is a free, local, measurable and reversible Windows optimizer for stable Counter-Strike 2 sessions.
+
+Official website: https://peekmify.github.io/
+Download: https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe
+Release notes: https://peekmify.github.io/changelog.html
+Privacy: https://peekmify.github.io/privacy.html
+Security report: https://peekmify.github.io/security/latest.json
+
+PeekMify does not inject into CS2, read game memory, install a driver, create an in-game overlay, intercept packets, or disable Microsoft Defender and Firewall. It measures local Windows, input, frame-pacing and network conditions, applies documented reversible settings, and restores the original state after the game.
