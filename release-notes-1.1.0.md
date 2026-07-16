@@ -11,4 +11,4 @@
 
 Microsoft Defender engine 1.1.26060.3008 with signatures 1.455.172.0 found no threats in the final application and installer on 2026-07-16. This build is not Authenticode-signed. Verify the SHA-256 before installing.
 
-`7B211EA534463E5D5A5CEC6D4C258C050F66442574E50BBC436DA5684B273B27`
+`4F98B0F5CEB78C3F4735551A857FD5EC67241CF93F4D35F623C4C6E66B9536FC`

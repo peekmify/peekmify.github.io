@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
   "installerUrl": "https://github.com/peekmify/peekmify.github.io/releases/download/v1.1.0/PeekMify-Setup-x64.exe",
-  "sha256": "7B211EA534463E5D5A5CEC6D4C258C050F66442574E50BBC436DA5684B273B27",
+  "sha256": "4F98B0F5CEB78C3F4735551A857FD5EC67241CF93F4D35F623C4C6E66B9536FC",
   "releaseNotesUrl": "https://peekmify.github.io/changelog.html",
   "mandatory": false
 }
