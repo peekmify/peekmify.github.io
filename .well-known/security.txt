@@ -1,0 +1,5 @@
+Contact: https://github.com/peekmify/peekmify.github.io/issues
+Canonical: https://peekmify.github.io/.well-known/security.txt
+Policy: https://peekmify.github.io/privacy.html
+Preferred-Languages: ru, en
+Expires: 2027-07-19T00:00:00Z

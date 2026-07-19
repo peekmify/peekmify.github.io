@@ -7,11 +7,17 @@
   <meta name="description" content="PeekMify 1.4.2 — бесплатный локальный оптимизатор Windows для стабильной игры в CS2: Match Lock, диагностика ping и jitter, контроль процессов и полный откат.">
   <meta name="keywords" content="PeekMify, Peek Mify, CS2 optimizer, оптимизатор CS2, Windows 11 gaming optimizer, Match Lock, уменьшить jitter, стабильный ping, frame pacing, input latency">
   <meta name="author" content="PeekMify">
+  <meta name="application-name" content="PeekMify">
+  <meta name="apple-mobile-web-app-title" content="PeekMify">
+  <meta name="color-scheme" content="dark">
+  <meta name="google-site-verification" content="gRLjTBxqRsjhLOtppxZdSMyCOLzBT88faaFkFMZFKrs">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://peekmify.github.io/">
-  <link rel="alternate" hreflang="ru" href="https://peekmify.github.io/?lang=ru">
-  <link rel="alternate" hreflang="en" href="https://peekmify.github.io/?lang=en">
+  <link rel="alternate" hreflang="ru" href="https://peekmify.github.io/ru/">
+  <link rel="alternate" hreflang="en" href="https://peekmify.github.io/en/">
   <link rel="alternate" hreflang="x-default" href="https://peekmify.github.io/">
+  <link rel="alternate" type="application/rss+xml" title="PeekMify releases" href="https://peekmify.github.io/feed.xml">
+  <link rel="sitemap" type="application/xml" href="https://peekmify.github.io/sitemap.xml">
   <meta property="og:title" content="PeekMify — CS2 Performance Optimizer">
   <meta property="og:description" content="Измеримая оптимизация, Match Lock и полный откат — без драйвера, инъекций и доступа к памяти CS2.">
   <meta property="og:image" content="https://peekmify.github.io/assets/app-ru.png">
@@ -32,7 +38,7 @@
   <link rel="apple-touch-icon" href="assets/peekmify-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="release.css?v=1.4.2-3">
+  <link rel="stylesheet" href="release.css?v=1.4.2-4">
   <link rel="stylesheet" href="donation.css">
   <link rel="stylesheet" href="security.css">
   <script type="application/ld+json">
@@ -45,7 +51,20 @@
         "url": "https://peekmify.github.io/",
         "name": "PeekMify",
         "alternateName": ["Peek Mify", "PeekMify CS2 Optimizer"],
-        "inLanguage": ["ru", "en"]
+        "inLanguage": ["ru", "en"],
+        "publisher": { "@id": "https://peekmify.github.io/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://peekmify.github.io/#organization",
+        "name": "PeekMify",
+        "url": "https://peekmify.github.io/",
+        "logo": "https://peekmify.github.io/assets/peekmify-icon.png",
+        "sameAs": [
+          "https://github.com/peekmify/peekmify.github.io",
+          "https://ko-fi.com/v4rkyn",
+          "https://www.donationalerts.com/r/v4rkyn"
+        ]
       },
       {
         "@type": "SoftwareApplication",
@@ -59,10 +78,24 @@
         "releaseNotes": "https://peekmify.github.io/changelog.html",
         "softwareVersion": "1.4.2",
         "fileSize": "133085483",
+        "dateModified": "2026-07-19",
+        "softwareRequirements": "Windows 10 22H2 or Windows 11, x64 CPU, 2 GB available RAM",
+        "featureList": ["Match Lock", "Ping and jitter diagnostics", "Input Pipeline Lab", "CPU Latency Engine", "Automatic rollback", "Russian and English interface"],
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "image": "https://peekmify.github.io/assets/app-ru.png",
-        "publisher": { "@type": "Organization", "name": "PeekMify", "url": "https://peekmify.github.io/" }
+        "publisher": { "@id": "https://peekmify.github.io/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://peekmify.github.io/#faq",
+        "inLanguage": "ru",
+        "mainEntity": [
+          { "@type": "Question", "name": "PeekMify уменьшит физический пинг?", "acceptedAnswer": { "@type": "Answer", "text": "PeekMify не меняет расстояние до сервера или маршрут провайдера. Он измеряет локальный jitter, потери и перегрузку и помогает выбрать более стабильный регион." } },
+          { "@type": "Question", "name": "Безопасно ли использовать PeekMify с FACEIT?", "acceptedAnswer": { "@type": "Answer", "text": "PeekMify не внедряется в CS2, не читает память игры, не устанавливает драйвер и не взаимодействует с Anti-Cheat. Официального одобрения FACEIT продукт не заявляет." } },
+          { "@type": "Question", "name": "Можно ли вернуть настройки после игры?", "acceptedAnswer": { "@type": "Answer", "text": "Да. PeekMify сохраняет исходное состояние до изменений и выполняет полный откат после закрытия CS2, при следующем запуске после сбоя или через аварийное восстановление." } },
+          { "@type": "Question", "name": "Как обновляется PeekMify?", "acceptedAnswer": { "@type": "Answer", "text": "Клиент получает официальный манифест версии, скачивает установщик из GitHub Releases и проверяет его SHA-256 перед запуском." } }
+        ]
       }
     ]
   }
@@ -248,6 +281,28 @@
       </div>
     </section>
 
+    <section class="section rating-section" id="rating">
+      <div class="rating-card reveal">
+        <div>
+          <div class="kicker" data-ru="ВАША ОЦЕНКА" data-en="YOUR RATING">ВАША ОЦЕНКА</div>
+          <h2 data-ru="Оцените PeekMify" data-en="Rate PeekMify">Оцените PeekMify</h2>
+          <p data-ru="Выберите от одной до пяти звёзд. По умолчанию выбрано 5." data-en="Choose from one to five stars. Five is selected by default.">Выберите от одной до пяти звёзд. По умолчанию выбрано 5.</p>
+        </div>
+        <div class="rating-control">
+          <div class="rating-stars" role="radiogroup" aria-label="Оценка PeekMify от 1 до 5">
+            <button type="button" role="radio" data-rating="1" aria-label="1 star">★</button>
+            <button type="button" role="radio" data-rating="2" aria-label="2 stars">★</button>
+            <button type="button" role="radio" data-rating="3" aria-label="3 stars">★</button>
+            <button type="button" role="radio" data-rating="4" aria-label="4 stars">★</button>
+            <button type="button" role="radio" data-rating="5" aria-label="5 stars">★</button>
+          </div>
+          <strong id="rating-value">5/5</strong>
+          <button id="rating-submit" class="rating-submit" type="button" data-ru="ОТПРАВИТЬ ОЦЕНКУ" data-en="SUBMIT RATING">ОТПРАВИТЬ ОЦЕНКУ</button>
+          <p id="rating-status" data-ru="Одна оценка сохраняется в этом браузере." data-en="One rating is saved in this browser.">Одна оценка сохраняется в этом браузере.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="support-section section reveal" id="support">
       <div class="support-orb" aria-hidden="true"><span>♥</span></div>
       <div class="support-copy">
@@ -274,7 +329,7 @@
   <footer>
     <div class="brand footer-brand"><img src="assets/peekmify-icon.png" alt="" width="38" height="38"><span>Peek<span>Mify</span></span></div>
     <p>© <span id="year"></span> PeekMify. <span data-ru="Независимый проект." data-en="Independent project.">Независимый проект.</span></p>
-    <div><a href="privacy.html" data-ru="Приватность" data-en="Privacy">Приватность</a><a href="changelog.html" data-ru="Изменения" data-en="Changelog">Изменения</a><a href="https://github.com/peekmify/peekmify.github.io">GitHub</a></div>
+    <div><a href="/ru/">RU</a><a href="/en/">EN</a><a href="privacy.html" data-ru="Приватность" data-en="Privacy">Приватность</a><a href="changelog.html" data-ru="Изменения" data-en="Changelog">Изменения</a><a href="https://github.com/peekmify/peekmify.github.io">GitHub</a></div>
   </footer>
 </body>
 </html>

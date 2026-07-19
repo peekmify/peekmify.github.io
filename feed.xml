@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PeekMify Releases</title>
+    <link>https://peekmify.github.io/</link>
+    <description>Official PeekMify releases, updates, and Windows CS2 optimization news.</description>
+    <language>en</language>
+    <atom:link href="https://peekmify.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sun, 19 Jul 2026 14:38:06 GMT</lastBuildDate>
+    <item>
+      <title>PeekMify 1.4.2</title>
+      <link>https://github.com/peekmify/peekmify.github.io/releases/tag/v1.4.2</link>
+      <guid isPermaLink="true">https://github.com/peekmify/peekmify.github.io/releases/tag/v1.4.2</guid>
+      <pubDate>Sun, 19 Jul 2026 14:38:06 GMT</pubDate>
+      <description>Updated RU/EN interface, steadier Match Lock and restore flow, expanded diagnostics, and 60/60 passing automated Release tests.</description>
+    </item>
+  </channel>
+</rss>

@@ -124,6 +124,49 @@
     } catch { /* Clipboard permissions can be denied by the browser. */ }
   });
 
+  const ratingButtons = [...document.querySelectorAll('[data-rating]')];
+  const ratingValue = document.getElementById('rating-value');
+  const ratingSubmit = document.getElementById('rating-submit');
+  const ratingStatus = document.getElementById('rating-status');
+  const ratingStorageKey = 'peekmify-rating-v1';
+  let selectedRating = 5;
+
+  function paintRating(value) {
+    selectedRating = Math.min(5, Math.max(1, Number(value) || 5));
+    ratingButtons.forEach(button => {
+      const active = Number(button.dataset.rating) <= selectedRating;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-checked', String(Number(button.dataset.rating) === selectedRating));
+    });
+    if (ratingValue) ratingValue.textContent = `${selectedRating}/5`;
+  }
+
+  function lockRating(storedValue) {
+    paintRating(storedValue);
+    ratingButtons.forEach(button => { button.disabled = true; });
+    if (ratingSubmit) {
+      ratingSubmit.disabled = true;
+      ratingSubmit.dataset.ru = 'ОЦЕНКА СОХРАНЕНА';
+      ratingSubmit.dataset.en = 'RATING SAVED';
+    }
+    if (ratingStatus) {
+      ratingStatus.dataset.ru = `Спасибо! Ваша оценка ${selectedRating}/5 сохранена в этом браузере.`;
+      ratingStatus.dataset.en = `Thank you! Your ${selectedRating}/5 rating is saved in this browser.`;
+    }
+    setLanguage(html.lang);
+  }
+
+  let storedRating = null;
+  try { storedRating = localStorage.getItem(ratingStorageKey); } catch { /* Storage can be disabled. */ }
+  if (storedRating && /^[1-5]$/.test(storedRating)) lockRating(storedRating);
+  else paintRating(5);
+
+  ratingButtons.forEach(button => button.addEventListener('click', () => paintRating(button.dataset.rating)));
+  ratingSubmit?.addEventListener('click', () => {
+    try { localStorage.setItem(ratingStorageKey, String(selectedRating)); } catch { /* Keep the UI usable. */ }
+    lockRating(selectedRating);
+  });
+
   document.getElementById('year').textContent = String(new Date().getFullYear());
 
   const canvas = document.getElementById('ambient');
