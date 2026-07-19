@@ -13,7 +13,7 @@
     html.lang = selected;
     translated.forEach(node => { node.textContent = node.dataset[selected]; });
     languageButtons.forEach(button => button.classList.toggle('active', button.dataset.setLang === selected));
-    const shot = selected === 'ru' ? 'assets/app-ru.jpg' : 'assets/app-en.jpg';
+    const shot = selected === 'ru' ? 'assets/app-ru.png' : 'assets/app-en.png';
     if (appShot) appShot.src = shot;
     if (galleryShot) galleryShot.src = shot;
     document.title = selected === 'ru'
@@ -81,10 +81,18 @@
         defenderStatus.dataset.ru = 'Угроз не обнаружено';
         defenderStatus.dataset.en = 'No threats detected';
       }
-      if (scanDate && report.generatedUtc) {
+      if (defenderStatus && report.microsoftDefender?.status === 'not-run') {
+        defenderStatus.dataset.ru = 'Новая проверка не запускалась';
+        defenderStatus.dataset.en = 'New scan not run';
+      }
+      if (scanDate && report.generatedUtc && report.microsoftDefender?.status === 'clean') {
         const date = new Date(report.generatedUtc).toLocaleDateString(html.lang === 'ru' ? 'ru-RU' : 'en-US');
         scanDate.dataset.ru = `Проверено: ${date}`;
         scanDate.dataset.en = `Scanned: ${date}`;
+      } else if (scanDate && report.generatedUtc) {
+        const date = new Date(report.generatedUtc).toLocaleDateString(html.lang === 'ru' ? 'ru-RU' : 'en-US');
+        scanDate.dataset.ru = `Отчёт сборки: ${date}`;
+        scanDate.dataset.en = `Build report: ${date}`;
       }
       if (installerHash && report.installer?.sha256) installerHash.textContent = report.installer.sha256.toUpperCase();
       if (virusTotalStatus && report.virusTotal) {

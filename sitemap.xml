@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://peekmify.github.io/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2026-07-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://peekmify.github.io/?lang=ru"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://peekmify.github.io/?lang=en"/>
   </url>
-  <url><loc>https://peekmify.github.io/privacy.html</loc><lastmod>2026-07-16</lastmod><priority>0.5</priority></url>
-  <url><loc>https://peekmify.github.io/changelog.html</loc><lastmod>2026-07-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://peekmify.github.io/privacy.html</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://peekmify.github.io/changelog.html</loc><lastmod>2026-07-19</lastmod><priority>0.6</priority></url>
 </urlset>
