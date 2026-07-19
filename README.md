@@ -2,6 +2,8 @@
 
 Official bilingual website and update channel for PeekMify:
 
+Current public version: **1.4.2**
+
 - Website: https://peekmify.github.io/
 - Latest installer: https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe
 - Update manifest: https://peekmify.github.io/update/latest.json

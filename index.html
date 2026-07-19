@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090b">
-  <meta name="description" content="PeekMify — локальный и обратимый оптимизатор Windows для стабильной игры в CS2.">
-  <meta name="keywords" content="PeekMify, CS2 optimizer, оптимизатор CS2, Windows gaming optimizer, Match Lock, jitter, ping, frame pacing">
+  <meta name="description" content="PeekMify 1.4.2 — бесплатный локальный оптимизатор Windows для стабильной игры в CS2: Match Lock, диагностика ping и jitter, контроль процессов и полный откат.">
+  <meta name="keywords" content="PeekMify, Peek Mify, CS2 optimizer, оптимизатор CS2, Windows 11 gaming optimizer, Match Lock, уменьшить jitter, стабильный ping, frame pacing, input latency">
   <meta name="author" content="PeekMify">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://peekmify.github.io/">
@@ -14,7 +14,9 @@
   <link rel="alternate" hreflang="x-default" href="https://peekmify.github.io/">
   <meta property="og:title" content="PeekMify — CS2 Performance Optimizer">
   <meta property="og:description" content="Измеримая оптимизация, Match Lock и полный откат — без драйвера, инъекций и доступа к памяти CS2.">
-  <meta property="og:image" content="https://peekmify.github.io/assets/app-ru.jpg">
+  <meta property="og:image" content="https://peekmify.github.io/assets/app-ru.png">
+  <meta property="og:image:width" content="443">
+  <meta property="og:image:height" content="513">
   <meta property="og:image:alt" content="PeekMify Windows application interface">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://peekmify.github.io/">
@@ -24,29 +26,45 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PeekMify — CS2 Performance Optimizer">
   <meta name="twitter:description" content="Measurable Windows optimization, Match Lock, and full restore for CS2.">
-  <meta name="twitter:image" content="https://peekmify.github.io/assets/app-ru.jpg">
-  <title>PeekMify — CS2 Performance Optimizer</title>
+  <meta name="twitter:image" content="https://peekmify.github.io/assets/app-ru.png">
+  <title>PeekMify 1.4.2 — оптимизатор Windows для CS2</title>
   <link rel="icon" href="assets/peekmify-icon.png">
   <link rel="apple-touch-icon" href="assets/peekmify-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="release.css">
   <link rel="stylesheet" href="donation.css">
   <link rel="stylesheet" href="security.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "PeekMify",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Windows 10, Windows 11",
-    "description": "A local, measurable and reversible Windows optimizer for stable Counter-Strike 2 sessions.",
-    "url": "https://peekmify.github.io/",
-    "downloadUrl": "https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe",
-    "softwareVersion": "1.1.0",
-    "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "image": "https://peekmify.github.io/assets/app-ru.jpg",
-    "publisher": { "@type": "Organization", "name": "PeekMify", "url": "https://peekmify.github.io/" }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://peekmify.github.io/#website",
+        "url": "https://peekmify.github.io/",
+        "name": "PeekMify",
+        "alternateName": ["Peek Mify", "PeekMify CS2 Optimizer"],
+        "inLanguage": ["ru", "en"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://peekmify.github.io/#software",
+        "name": "PeekMify",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10 22H2, Windows 11",
+        "description": "A free, local, measurable and reversible Windows optimizer for stable Counter-Strike 2 sessions.",
+        "url": "https://peekmify.github.io/",
+        "downloadUrl": "https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe",
+        "releaseNotes": "https://peekmify.github.io/changelog.html",
+        "softwareVersion": "1.4.2",
+        "fileSize": "133085483",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://peekmify.github.io/assets/app-ru.png",
+        "publisher": { "@type": "Organization", "name": "PeekMify", "url": "https://peekmify.github.io/" }
+      }
+    ]
   }
   </script>
   <script defer src="app.js"></script>
@@ -95,17 +113,22 @@
           <a class="ghost" href="#how"><span data-ru="Как это работает" data-en="How it works">Как это работает</span><span>→</span></a>
         </div>
         <div class="release-line">
-          <span><i class="status-dot"></i><span id="release-version">v1.1.0</span></span>
+          <span><i class="status-dot"></i><span id="release-version">v1.4.2</span></span>
           <span>Windows 10 / 11 x64</span>
           <span data-ru="Автономная сборка" data-en="Self-contained build">Автономная сборка</span>
         </div>
+        <a class="release-badge" href="changelog.html" aria-label="PeekMify 1.4.2 release notes">
+          <span class="release-badge__spark" aria-hidden="true"></span>
+          <span><strong>PEEKMIFY 1.4.2</strong><small data-ru="Новый интерфейс · стабильнее Match Lock · 60/60 тестов" data-en="New interface · steadier Match Lock · 60/60 tests">Новый интерфейс · стабильнее Match Lock · 60/60 тестов</small></span>
+          <b aria-hidden="true">→</b>
+        </a>
       </div>
 
       <div class="hero-visual reveal delay-1">
         <div class="orbit one"></div><div class="orbit two"></div>
         <div class="app-window">
           <div class="window-glow"></div>
-          <img id="app-shot" src="assets/app-ru.jpg" alt="PeekMify application home screen" width="445" height="518">
+          <img id="app-shot" src="assets/app-ru.png" alt="PeekMify application home screen" width="443" height="513">
           <div class="scanline"></div>
         </div>
         <div class="floating-card latency"><span>P95</span><strong>REAL DATA</strong><small data-ru="без подмены метрик" data-en="no fake metrics">без подмены метрик</small></div>
@@ -210,7 +233,7 @@
 
     <section class="section screenshots" id="screenshots">
       <div class="section-heading reveal"><div class="kicker" data-ru="ИНТЕРФЕЙС" data-en="INTERFACE">ИНТЕРФЕЙС</div><h2 data-ru="Один экран. Только важное." data-en="One screen. Only what matters.">Один экран. Только важное.</h2></div>
-      <div class="shot-stage reveal"><div class="shot-aura"></div><img id="gallery-shot" src="assets/app-ru.jpg" alt="PeekMify user interface" width="445" height="518"></div>
+      <div class="shot-stage reveal"><div class="shot-aura"></div><img id="gallery-shot" src="assets/app-ru.png" alt="PeekMify user interface" width="443" height="513"></div>
     </section>
 
     <section class="section faq" id="faq">
