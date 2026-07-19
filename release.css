@@ -17,5 +17,5 @@
 @keyframes appAura { to { transform:rotate(360deg); } }
 @keyframes shotBreath { 0%,100% { transform:scale(.98); opacity:.45; } 50% { transform:scale(1.02); opacity:1; } }
 @media (max-width:1050px) { .release-badge { margin-inline:auto; } }
-@media (max-width:680px) { .hero h1 { font-size:39px; line-height:.93; letter-spacing:-.065em; } .release-badge { width:100%; text-align:left; } .release-badge small { font-size:9px; } .app-window::before { inset:-10px; } .shot-stage::after { width:90vw; height:108vw; } }
+@media (max-width:680px) { .hero { grid-template-columns:minmax(0,1fr); } .hero-copy { min-width:0; } .hero h1 { max-width:100%; font-size:36px; line-height:.94; letter-spacing:-.06em; } .release-badge { width:100%; text-align:left; } .release-badge small { font-size:9px; } .app-window::before { inset:-10px; } .shot-stage::after { width:90vw; height:108vw; } }
 @media (prefers-reduced-motion:reduce) { .release-badge::before,.app-window::before,.shot-stage::after { animation:none; } }
