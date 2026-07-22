@@ -1,10 +1,10 @@
 {
   "version": "1.5.0",
-  "generatedUtc": "2026-07-22T04:03:41Z",
+  "generatedUtc": "2026-07-22T04:32:00Z",
   "installer": {
     "fileName": "PeekMify-Setup-x64.exe",
-    "sizeBytes": 133316351,
-    "sha256": "6580399AE42CF760180A9D82458999271268C9ECAFB011EA78B2A495E65622C3",
+    "sizeBytes": 123927239,
+    "sha256": "09820B74D5F5557565F0BCCB98FFB6791F05F7795B545A186FFDF0784EAF1636",
     "authenticode": "not-signed"
   },
   "microsoftDefender": {

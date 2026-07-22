@@ -17,7 +17,7 @@ Free self-contained Windows 10/11 x64 release.
 
 `PeekMify-Setup-x64.exe`
 
-SHA-256: `6580399AE42CF760180A9D82458999271268C9ECAFB011EA78B2A495E65622C3`
+SHA-256: `09820B74D5F5557565F0BCCB98FFB6791F05F7795B545A186FFDF0784EAF1636`
 
 This free build is not Authenticode-signed. Verify the SHA-256 before running it.
 
