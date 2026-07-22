@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090b">
-  <meta name="description" content="PeekMify 1.4.2 — бесплатный локальный оптимизатор Windows для стабильной игры в CS2: Match Lock, диагностика ping и jitter, контроль процессов и полный откат.">
+  <meta name="description" content="PeekMify 1.5.0 — бесплатный локальный оптимизатор Windows для стабильной игры в CS2: адаптивная парковка CPU, Input Pipeline Lab, измеряемая сеть, Match Lock и полный откат.">
   <meta name="keywords" content="PeekMify, Peek Mify, CS2 optimizer, оптимизатор CS2, Windows 11 gaming optimizer, Match Lock, уменьшить jitter, стабильный ping, frame pacing, input latency">
   <meta name="author" content="PeekMify">
   <meta name="application-name" content="PeekMify">
@@ -33,12 +33,13 @@
   <meta name="twitter:title" content="PeekMify — CS2 Performance Optimizer">
   <meta name="twitter:description" content="Measurable Windows optimization, Match Lock, and full restore for CS2.">
   <meta name="twitter:image" content="https://peekmify.github.io/assets/app-ru.png">
-  <title>PeekMify 1.4.2 — оптимизатор Windows для CS2</title>
+  <title>PeekMify 1.5.0 — оптимизатор Windows для CS2</title>
   <link rel="icon" href="assets/peekmify-icon.png">
   <link rel="apple-touch-icon" href="assets/peekmify-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="release.css?v=1.4.2-4">
+  <link rel="stylesheet" href="release.css?v=1.5.0-1">
+  <link rel="stylesheet" href="install.css?v=1.5.0-1">
   <link rel="stylesheet" href="donation.css">
   <link rel="stylesheet" href="security.css">
   <script type="application/ld+json">
@@ -76,7 +77,7 @@
         "url": "https://peekmify.github.io/",
         "downloadUrl": "https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe",
         "releaseNotes": "https://peekmify.github.io/changelog.html",
-        "softwareVersion": "1.4.2",
+        "softwareVersion": "1.5.0",
         "fileSize": "133085483",
         "dateModified": "2026-07-19",
         "softwareRequirements": "Windows 10 22H2 or Windows 11, x64 CPU, 2 GB available RAM",
@@ -146,13 +147,13 @@
           <a class="ghost" href="#how"><span data-ru="Как это работает" data-en="How it works">Как это работает</span><span>→</span></a>
         </div>
         <div class="release-line">
-          <span><i class="status-dot"></i><span id="release-version">v1.4.2</span></span>
+          <span><i class="status-dot"></i><span id="release-version">v1.5.0</span></span>
           <span>Windows 10 / 11 x64</span>
           <span data-ru="Автономная сборка" data-en="Self-contained build">Автономная сборка</span>
         </div>
-        <a class="release-badge" href="changelog.html" aria-label="PeekMify 1.4.2 release notes">
+        <a class="release-badge" href="release-notes-1.5.0.html" aria-label="PeekMify 1.5.0 release notes">
           <span class="release-badge__spark" aria-hidden="true"></span>
-          <span><strong>PEEKMIFY 1.4.2</strong><small data-ru="Новый интерфейс · стабильнее Match Lock · 60/60 тестов" data-en="New interface · steadier Match Lock · 60/60 tests">Новый интерфейс · стабильнее Match Lock · 60/60 тестов</small></span>
+          <span><strong>PEEKMIFY 1.5.0</strong><small data-ru="CPU Latency Engine · Input Pipeline · 74/74 тестов" data-en="CPU Latency Engine · Input Pipeline · 74/74 tests">CPU Latency Engine · Input Pipeline · 74/74 тестов</small></span>
           <b aria-hidden="true">→</b>
         </a>
       </div>
@@ -322,6 +323,10 @@
       <h2 data-ru="Готов к стабильному матчу?" data-en="Ready for a stable match?">Готов к стабильному матчу?</h2>
       <p data-ru="Сначала измерение. Затем безопасная оптимизация. После игры — полный возврат." data-en="Measure first. Optimize safely. Restore completely after the game.">Сначала измерение. Затем безопасная оптимизация. После игры — полный возврат.</p>
       <a class="download primary magnetic" href="https://github.com/peekmify/peekmify.github.io/releases/latest/download/PeekMify-Setup-x64.exe"><span class="bolt">ϟ</span><span data-ru="СКАЧАТЬ PEEKMIFY" data-en="DOWNLOAD PEEKMIFY">СКАЧАТЬ PEEKMIFY</span><span class="shine"></span></a>
+      <div class="powershell-install">
+        <span data-ru="Установка через PowerShell" data-en="Install with PowerShell">Установка через PowerShell</span>
+        <code>irm https://peekmify.github.io/install.ps1 | iex</code>
+      </div>
       <small>Windows 10/11 · x64 · <span data-ru="бесплатно" data-en="free">бесплатно</span></small>
     </section>
   </main>

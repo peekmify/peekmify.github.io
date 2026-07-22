@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="PeekMify 1.5.0: адаптивная парковка ядер, Input Pipeline Lab, измеряемая сеть, безопасная очистка и полный откат.">
+  <link rel="canonical" href="https://peekmify.github.io/release-notes-1.5.0.html">
+  <title>PeekMify 1.5.0 — Release notes</title>
+  <link rel="icon" href="assets/peekmify-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <style>.legal{max-width:850px;margin:auto;padding:80px 25px 130px}.legal h1{font-size:52px}.legal h2{margin-top:42px;color:#ff6500}.legal p,.legal li{color:#a1a6af}.legal a{color:#ff6500}.release-meta{padding:14px 17px;border:1px solid #363b45;border-radius:12px;background:#101216;color:#cfd3da}.release-meta code{color:#ff8b42;overflow-wrap:anywhere}</style>
+</head>
+<body>
+  <main class="legal">
+    <a class="back" href="index.html">← PeekMify</a>
+    <h1>PeekMify 1.5.0</h1>
+    <p>22.07.2026 · Windows 10/11 x64 · бесплатный выпуск</p>
+    <p class="release-meta">SHA-256 установщика: <code>6580399AE42CF760180A9D82458999271268C9ECAFB011EA78B2A495E65622C3</code></p>
+    <h2>Что нового / What's new</h2>
+    <ul>
+      <li>Адаптивный CPU Latency Engine выбирает Windows Default, 50% или 75% минимально активных ядер по реальной парковке, P99 wake latency, clock stability и CPU headroom.</li>
+      <li>Официальные Windows CPU Sets используются только для подтверждённой hybrid-топологии; FACEIT и системные процессы не ограничиваются.</li>
+      <li>Input Pipeline Lab измеряет Raw Input, polling stability, p95/p99, click-to-frame, USB topology и целостность настроек указателя без вмешательства в CS2.</li>
+      <li>Сетевой профиль меняет MTU только при повторяемом high-confidence результате; DNS остаётся рекомендацией, если не влияет на игровой маршрут.</li>
+      <li>Безопасная очистка работает асинхронно, не трогает файлы CS2, конфигурацию, загрузки или shader cache.</li>
+      <li>Match Lock получил новый переключатель, улучшенную анимацию кольца, автоматическое обнаружение CS2 и полный откат после выхода.</li>
+      <li>Исправлены ложная подпись «улучшено» для старого отчёта с худшим jitter и перенос длинного статуса в центре кольца.</li>
+      <li>Release validation: 74/74 automated tests passed; RU/EN, navigation, process save, Match Lock toggle and restore were smoke-tested.</li>
+    </ul>
+    <h2>Границы</h2>
+    <p>PeekMify не меняет серверную регистрацию попаданий, не внедряется в CS2, не читает память игры, не ставит драйвер и не отключает защиту Windows. Если измерение не подтверждает пользу, параметр остаётся Windows Default.</p>
+  </main>
+</body>
+</html>

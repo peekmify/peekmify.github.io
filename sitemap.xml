@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://peekmify.github.io/</loc>
-    <lastmod>2026-07-19</lastmod>
+    <lastmod>2026-07-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://peekmify.github.io/ru/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://peekmify.github.io/ru/</loc>
-    <lastmod>2026-07-19</lastmod>
+    <lastmod>2026-07-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://peekmify.github.io/ru/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://peekmify.github.io/en/</loc>
-    <lastmod>2026-07-19</lastmod>
+    <lastmod>2026-07-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://peekmify.github.io/ru/"/>
@@ -28,5 +28,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://peekmify.github.io/"/>
   </url>
   <url><loc>https://peekmify.github.io/privacy.html</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://peekmify.github.io/changelog.html</loc><lastmod>2026-07-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://peekmify.github.io/changelog.html</loc><lastmod>2026-07-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://peekmify.github.io/release-notes-1.5.0.html</loc><lastmod>2026-07-22</lastmod><priority>0.7</priority></url>
 </urlset>

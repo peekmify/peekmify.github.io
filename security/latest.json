@@ -1,17 +1,17 @@
 {
-  "version": "1.4.2",
-  "generatedUtc": "2026-07-19T14:30:00Z",
+  "version": "1.5.0",
+  "generatedUtc": "2026-07-22T04:03:41Z",
   "installer": {
     "fileName": "PeekMify-Setup-x64.exe",
-    "sizeBytes": 133085483,
-    "sha256": "0A6E421EE3B9BBC337D53FA1592BCBEFD0E52FD8AABB995CCEDBF43D3C31C947",
+    "sizeBytes": 133316351,
+    "sha256": "6580399AE42CF760180A9D82458999271268C9ECAFB011EA78B2A495E65622C3",
     "authenticode": "not-signed"
   },
   "microsoftDefender": {
     "status": "not-run",
     "engineVersion": "",
     "signatureVersion": "",
-    "details": "No new Microsoft Defender scan was run for build 1.4.2. Verify the published SHA-256 before installation."
+    "details": "No Microsoft Defender scan is claimed for build 1.5.0. Verify the published SHA-256 before installation."
   },
   "virusTotal": {
     "status": "pending",
