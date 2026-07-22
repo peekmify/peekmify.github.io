@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-19T11:50:02.7449194+00:00",
+  "files": [
+    {
+      "path": "optimization-rules.json",
+      "sha256": "F584D15C0B6F6F98B46DBDDAB4FC42FB355A9D66207E071EF6431E622C290C77",
+      "length": 1128
+    },
+    {
+      "path": "hardware-database.json",
+      "sha256": "7CA01B446C55781EBE08D7EE295E481369DBF7AB3D871217712BB04E3A8CA773",
+      "length": 753
+    },
+    {
+      "path": "driver-database.json",
+      "sha256": "D31BCA109ECD959E76ED8EB0FE33DC55676C63812C46F13EB39E670094767879",
+      "length": 576
+    },
+    {
+      "path": "compatibility-tables.json",
+      "sha256": "45E25A42E340C1482655AFCCC17981C67D11343EC6D69A3B1CD4E77B24C56D95",
+      "length": 484
+    },
+    {
+      "path": "profiles.json",
+      "sha256": "62D4377B991CB6D27BC9031254FCCE72D14F30A79519B843B7C9A1C40510DFFC",
+      "length": 522
+    },
+    {
+      "path": "known-issues.json",
+      "sha256": "54A55C9A4DD939758DEFA961D1FED955320CAE6C479A920293279985BF7413D3",
+      "length": 1010
+    },
+    {
+      "path": "rollback-rules.json",
+      "sha256": "57374A1186238C73C77B986DCBA13824F7CDCD5D6193B9FC4BD125261FCA39CC",
+      "length": 768
+    }
+  ],
+  "signature": "Ipv0SstzXnDnJbGBWUtOrg1RuBL\u002Bqo3guQRLwpALwlNfMxOqJsr/NDkMtIwJzbD6ekfKkjj9RW/pFkcD5tmaGA=="
+}

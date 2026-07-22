@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1",
+  "profiles": [
+    { "id": "WindowsDefault", "minimumSamples": 0, "selection": "fallback" },
+    { "id": "Stable", "minimumSamples": 3, "selection": "lowestP99WithoutRegression", "thermalGuard": true, "networkGuard": true },
+    { "id": "Adaptive", "minimumSamples": 5, "selection": "highestWilsonScoreForSimilarHardware", "thermalGuard": true, "networkGuard": true }
+  ],
+  "aggressivePreset": null,
+  "reason": "No universal aggressive profile is applied without repeated A/B measurements."
+}

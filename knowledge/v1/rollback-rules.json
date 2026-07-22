@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1",
+  "rules": [
+    { "resource": "powerScheme", "snapshot": ["activeGuid", "acValues", "dcValues"], "restoreOn": ["gameExit", "crash", "thermalRegression", "manualRestore"] },
+    { "resource": "processState", "snapshot": ["priorityClass", "cpuSets", "powerThrottling"], "restoreOn": ["gameExit", "processExit", "crash", "manualRestore"] },
+    { "resource": "networkAdapter", "snapshot": ["propertyName", "registryKeyword", "originalValue"], "restoreOn": ["lossRegression", "connectivityLoss", "manualRestore"] },
+    { "resource": "applicationSettings", "snapshot": ["schemaVersion", "value"], "restoreOn": ["deleteData", "consentRevoked"] }
+  ],
+  "emergencyOrder": ["networkAdapter", "processState", "powerScheme", "applicationSettings"]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1",
+  "issues": [
+    { "id": "bcdedit.timer-gaming", "severity": "blocked", "summary": "BCDEdit timer switches are debugging controls, not universal gaming optimizations." },
+    { "id": "mmcss.zero", "severity": "blocked", "summary": "SystemResponsiveness values below 10 do not mean zero reservation on supported Windows behavior." },
+    { "id": "realtime-priority", "severity": "blocked", "summary": "Realtime priority can starve input, audio and Windows services." },
+    { "id": "disable-security", "severity": "blocked", "summary": "Disabling Defender, Firewall, DEP, CFG, HVCI or Secure Boot is not an optimization profile." },
+    { "id": "tcp-tweaks-cs2", "severity": "advisory", "summary": "TCP acknowledgement and Nagle registry tweaks do not directly optimize CS2 UDP gameplay traffic." },
+    { "id": "bios-overclock", "severity": "advisorOnly", "summary": "PBO, Curve Optimizer, XMP and EXPO can affect stability and warranty and are never written automatically." }
+  ]
+}

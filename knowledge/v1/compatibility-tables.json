@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1",
+  "windows": [
+    { "minimumBuild": 19045, "features": ["processPriority", "powerPlan", "networkDiagnostics", "rawInputLab"] },
+    { "minimumBuild": 22000, "features": ["windowedGameOptimizationsAdvisor", "hardwareGpuSchedulingAdvisor"] }
+  ],
+  "faceit": { "processModification": "blocked", "memoryAccess": "blocked", "dllInjection": "blocked", "packetInterception": "blocked" },
+  "firmware": { "automaticWrites": "blocked", "advisorMode": "allowed" }
+}

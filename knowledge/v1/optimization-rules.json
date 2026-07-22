@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1",
+  "rules": [
+    { "id": "process.background-eco", "mode": "safeAutomatic", "requiresMeasurement": true, "rollback": "restoreProcessState", "scope": "userApprovedBackgroundProcesses" },
+    { "id": "power.session-plan", "mode": "safeAutomatic", "requiresMeasurement": true, "rollback": "restorePowerScheme", "scope": "matchSession" },
+    { "id": "network.rss", "mode": "measuredExperiment", "requiresMeasurement": true, "rollback": "restoreAdapterProperty", "scope": "supportedAdapters" },
+    { "id": "network.eee", "mode": "measuredExperiment", "requiresMeasurement": true, "rollback": "restoreAdapterProperty", "scope": "supportedWiredAdapters" },
+    { "id": "cpu.core-parking", "mode": "measuredExperiment", "requiresMeasurement": true, "rollback": "restorePowerScheme", "scope": "sessionPowerPlanOnly" },
+    { "id": "gpu.reflex", "mode": "advisorOnly", "requiresMeasurement": true, "rollback": "userGameSetting", "scope": "supportedNvidiaGpu" },
+    { "id": "gpu.anti-lag-2", "mode": "advisorOnly", "requiresMeasurement": true, "rollback": "userGameSetting", "scope": "supportedAmdGpu" }
+  ]
+}

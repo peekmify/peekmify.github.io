@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1",
+  "hardwareClasses": [
+    { "id": "cpu.hybrid", "match": { "efficiencyClassesRequired": true }, "guidance": ["testWindowsDefaultFirst", "neverRestrictAntiCheat", "useDocumentedCpuSetsOnly"] },
+    { "id": "cpu.amd-x3d", "match": { "cpuModelContains": "X3D" }, "guidance": ["advisorOnlyFirmwareFeatures", "measureThermalStability"] },
+    { "id": "network.wifi", "match": { "interfaceType": "wireless" }, "guidance": ["measureLossAndJitter", "doNotForceDuplex", "suggestWiredABTest"] },
+    { "id": "storage.hdd", "match": { "mediaType": "HDD" }, "guidance": ["reportHardwareLimit", "doNotDisableSecurityScanning"] }
+  ],
+  "identifiersExcluded": ["serialNumber", "macAddress", "deviceInstancePath", "steamId", "windowsSid"]
+}
